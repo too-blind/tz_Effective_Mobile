@@ -1,0 +1,14 @@
+# binaries
+app
+*.exe
+*.out
+
+# build
+/build
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
